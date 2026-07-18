@@ -144,6 +144,6 @@ As soon as you upload the Resume, job title ans your email you will get the resu
 
 ## 👨‍💻 Author
 
-Sachin Satale
+Harshdeepkour Bungai
 
 Aspiring AI Engineer | Data Analyst | ML Enthusiast
